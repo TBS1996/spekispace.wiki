@@ -1,1 +1,3 @@
-Welcome to the spekispace wiki!
+
+just my rambling about stuff i wanna do for speki
+

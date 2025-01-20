@@ -1,0 +1,3 @@
+while I stopped working on this, progress with syncing should make it easier. I cna make a github syncer trait, which will before the sync, pull items from upstream, then i can fetch everything from the origin/main, fetch everything from main, sync them, write to both basically, and maybe force override origin/main since i take care of merging?
+
+idk about the github sync from web-app as i thought of earlier.

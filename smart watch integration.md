@@ -1,0 +1,1 @@
+maybe can integrate smart watch data into the app so users can see how well their memory affected by things like sleep recovery exercise

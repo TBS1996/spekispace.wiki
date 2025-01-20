@@ -1,4 +1,8 @@
-## todo
+
+
+# Pre-release goals
+
+stuff i should do before i "publish" this app 
 
 - make certain cards trivial, like instances of certain classes
 - make dependency removal more intuitive, not accidentally clicking it away

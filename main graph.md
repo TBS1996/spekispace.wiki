@@ -1,0 +1,1 @@
+maybe that main global graph thing can simply be a collection i make where i incorporate all the collections i think are good

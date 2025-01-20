@@ -1,0 +1,1 @@
+some place where you can store free text, and maybe make cards out of that. so if you're not entirely sure how to strucutre somtehing into flashcards yet. can also double as a hub for incremental reading. maybe be able to make clozes from there. 
