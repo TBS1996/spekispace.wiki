@@ -1,5 +1,3 @@
-
-
 # Pre-release goals
 
 stuff i should do before i "publish" this app 
@@ -15,6 +13,10 @@ stuff i should do before i "publish" this app
 - fix bug where card reference dont show up sometimes in cardviewer
 - if too many dependencies of a card in graphview, instead of render, just show like e.g. "100+" on a node and if you press it, it'll open a browse page with all the dependencies listed there.
 - make collections pretty
+- hide suspended cards when searching
++ delete dependency from review page, like an X on the list
+
+
 
 ## done
 
@@ -23,6 +25,12 @@ stuff i should do before i "publish" this app
 - suspend from review
 - collections 
 - remove all dependencies and dependents of a card in the cache on persist() call
+- audio
+
+
+## maybe-post-release
+
+make cardprovider generic over Clone + AsRef wrapper, so it can get you signals instead of arcs directly
 
 # post-release goals
 
@@ -31,7 +39,6 @@ stuff i should do before i "publish" this app
 - links embedded in text
 - desktop version
 - priorities
-- audio
 - firestore backups
 - symlink, if you wanna merge a card to another one, turn one card into a symlink to the other card lol. 
 - add sorter stuff (mentioned above)
@@ -43,4 +50,5 @@ stuff i should do before i "publish" this app
 - natively support composite items in the provider trait (like how card is RawCard, Metadata, and Reviews)
 - tag for a card having all its dependencies in order and stuff (so like, even more finished than finished)
 - singleton item stuff. maybe just use normal Item but hardcode ID to be nill lol
-- notes
+- [[notes]]
+- reverse card button, where the other one is a reference to the first one
